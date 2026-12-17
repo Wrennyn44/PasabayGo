@@ -12,38 +12,68 @@
 .swiftpm/
 migrate_working_dir/
 
-# IntelliJ related
+# IntelliJ / Android Studio
 *.iml
 *.ipr
 *.iws
 .idea/
 
-# The .vscode folder contains launch configuration and tasks you configure in
-# VS Code which you may wish to be included in version control, so this line
-# is commented out by default.
-#.vscode/
+# VS Code
+# Keep .vscode settings and launch configurations if needed.
+# .vscode/
 
-# Flutter/Dart/Pub related
+# Flutter / Dart / Pub
 **/doc/api/
 **/ios/Flutter/.last_build_id
 .dart_tool/
+.flutter-plugins
 .flutter-plugins-dependencies
 .pub-cache/
 .pub/
 /build/
 /coverage/
+.packages
 
-# Symbolication related
-app.*.symbols
+# Flutter generated files
+.flutter-plugins-dependencies
 
-# Obfuscation related
-app.*.map.json
-
-# Android Studio will place build artifacts here
+# Android build artifacts
 /android/app/debug
 /android/app/profile
 /android/app/release
+/android/.gradle/
 
-# Widget Preview related
+# Symbolication
+app.*.symbols
+
+# Obfuscation
+app.*.map.json
+
+# Widget Preview
 .widget_preview/
-node_modules
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Supabase local environment
+supabase/.temp/
+
+# Signing keys and credentials
+*.jks
+*.keystore
+key.properties
+google-services.json
+GoogleService-Info.plist
+
+# IDE and operating system
+.vs/
+Thumbs.db
+desktop.ini
