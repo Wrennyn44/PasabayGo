@@ -2,5 +2,8 @@
   "allowScripts": {
     "@firebase/util@1.15.3": true,
     "protobufjs@7.6.6": true
+  },
+  "dependencies": {
+    "@supabase/server": "^1.10.0"
   }
 }
